@@ -25,3 +25,7 @@ skills-lock.json
 # Codex packaging — excluded from the Claude-only initial release
 .codex-plugin/
 CODEX_PLUGIN_FOLLOWUPS.md
+
+.codesk
+config.bat
+node_modules
